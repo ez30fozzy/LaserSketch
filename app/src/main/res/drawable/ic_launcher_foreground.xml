@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- pencil body -->
+    <path android:fillColor="#F5C542" android:pathData="M64,30 L78,44 L48,74 L34,60 Z" />
+    <!-- sharpened wood -->
+    <path android:fillColor="#E8C4A0" android:pathData="M34,60 L48,74 L28,80 Z" />
+    <!-- graphite tip -->
+    <path android:fillColor="#2B2B2B" android:pathData="M28,80 L29.8,74 L34,78.2 Z" />
+    <!-- eraser -->
+    <path android:fillColor="#E57373" android:pathData="M64,30 L70,24 L84,38 L78,44 Z" />
+</vector>
